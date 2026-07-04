@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets & local launch scripts (contain real API keys)
+.env
+run_dev.bat
+
+# Local tooling & runtime artifacts
+.claude/
+.gradio/
+*.log
+
+# Editor / OS junk
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
