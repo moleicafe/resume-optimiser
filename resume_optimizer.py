@@ -1,4 +1,4 @@
-"""Resume optimization feature for JobFit AI.
+"""Resume optimization feature for AI Resume Optimiser.
 
 Runs the same category of analysis demonstrated manually for a sample resume:
 ATS compatibility scoring, professional summary rewrite, bullet-point
@@ -442,7 +442,7 @@ def optimize_resume(resume_file: str, job_description: str):
     resume_text = extract_resume_text(resume_file)
     data = call_optimizer(resume_text, job_description or "")
 
-    workdir = tempfile.mkdtemp(prefix="jobfit_resume_")
+    workdir = tempfile.mkdtemp(prefix="resume_opt_")
     docx_path = os.path.join(workdir, "Optimized_Resume.docx")
     pdf_path = os.path.join(workdir, "Optimized_Resume.pdf")
 

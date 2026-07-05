@@ -25,7 +25,7 @@ Roles: AI Transformation, Machine Learning, Data Science, or Cloud.
 Seniority: mid to senior. Open to enterprise, consulting, and product roles."""
 
 AGENT_INSTRUCTIONS = """
-You are JobFit AI, a focused job-search agent.
+You are a focused job-search agent.
 
 Search strategy:
 - Focus on the major job boards: LinkedIn Jobs, JobStreet, Indeed, and Glassdoor.
@@ -51,7 +51,7 @@ Report rules:
 
 Use exactly this Markdown structure:
 
-# JobFit AI Report
+# Job Search Report
 
 ## Best Match
 
@@ -210,7 +210,7 @@ def read_job_page(url: str) -> str:
 TOOL_FUNCTIONS = {"search_jobs": search_jobs, "read_job_page": read_job_page}
 
 
-def run_jobfit(cv_file: str, preferences: str):
+def run_job_search(cv_file: str, preferences: str):
     logs = []
 
     def emit(message: str, report: str = ""):
@@ -533,10 +533,10 @@ h1, h2, h3, h4 {
 """
 
 
-with gr.Blocks(title="JobFit AI") as demo:
+with gr.Blocks(title="AI Resume Optimiser") as demo:
     gr.Markdown(
         """
-# JobFit AI
+# AI Resume Optimiser
 
 Find jobs that fit and optimize your resume for ATS and recruiters.
 """,
@@ -555,7 +555,7 @@ Find jobs that fit and optimize your resume for ATS and recruiters.
                     lines=8,
                     placeholder="Template — Country: Singapore | Roles: AI Transformation, Machine Learning, Data Science, or Cloud | Work mode: onsite or hybrid (prefer Singapore office) | Seniority: mid to senior",
                 )
-            run_button = gr.Button("Generate JobFit Report", variant="primary", elem_id="run-button")
+            run_button = gr.Button("Generate Job Search Report", variant="primary", elem_id="run-button")
             logs_output = gr.Textbox(
                 label="Progress log",
                 lines=8,
@@ -580,7 +580,7 @@ Find jobs that fit and optimize your resume for ATS and recruiters.
                 show_progress="hidden",
             )
             run_event.then(
-                fn=run_jobfit,
+                fn=run_job_search,
                 inputs=[cv_input, preferences_input],
                 outputs=[logs_output, report_output],
                 show_progress="hidden",

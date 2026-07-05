@@ -1,8 +1,8 @@
-# JobFit AI
+# AI Resume Optimiser
 
 **AI-powered job search and resume optimizer for the Singapore market — a Claude agent finds and ranks live job listings that fit your CV, then rewrites your resume into an ATS-friendly, auto-fitted two-page DOCX/PDF.**
 
-Job hunting means juggling four job boards, guessing what Applicant Tracking Software wants, and hand-tuning your resume for every application. JobFit AI collapses that into two clicks: upload a CV and get a ranked shortlist of real, current listings from LinkedIn Jobs, JobStreet, Indeed, and Glassdoor — then get your resume rewritten with quantified achievement bullets, scored for ATS compatibility, and exported as a polished document that fits exactly two pages.
+Job hunting means juggling four job boards, guessing what Applicant Tracking Software wants, and hand-tuning your resume for every application. AI Resume Optimiser collapses that into two clicks: upload a CV and get a ranked shortlist of real, current listings from LinkedIn Jobs, JobStreet, Indeed, and Glassdoor — then get your resume rewritten with quantified achievement bullets, scored for ATS compatibility, and exported as a polished document that fits exactly two pages.
 
 > 🖼️ **Screenshots coming soon** — Discord-dark UI on OLED black.
 
