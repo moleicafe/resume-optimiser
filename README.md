@@ -36,8 +36,8 @@ Job hunting means juggling four job boards, guessing what Applicant Tracking Sof
 **Install**
 
 ```bash
-git clone https://github.com/moleicafe/jobfit-ai.git
-cd jobfit-ai
+git clone https://github.com/moleicafe/resume-optimiser.git
+cd resume-optimiser
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt   # Windows
 ```
